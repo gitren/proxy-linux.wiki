@@ -1,0 +1,1 @@
+This project is about proxy on linux. When use lubuntu, I am very painful. It is not convenient.So I create this project.This project uses Qt to develop.I hope you can join  it.
